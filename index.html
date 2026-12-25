@@ -532,7 +532,7 @@ function finish(){
   statusText.textContent="大当たり！！";
   statusText.classList.add("win");
   const lines=paylines.filter(line=>line.every(([col,row])=>finalGrid[col][row]==="７"));
-  document.querySelector(".jackpot-title").innerHTML="激熱！！<br>激熱！！<br>激熱！！";
+  document.querySelector(".jackpot-title").innerHTML="激熱！！<br>激熱！！<br>最強Densys！！";
   jackpotMessage.textContent="７７７！！大当たり！！ "+lines.length+"ライン！！";
   document.body.classList.add("hot");
   overlay.classList.add("show");
