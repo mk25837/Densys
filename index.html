@@ -211,7 +211,7 @@ body.hot{animation:shake .12s infinite}
 
 <div class="jackpot-overlay" id="overlay">
  <canvas id="fireworksCanvas"></canvas>
- <div class="jackpot-title">激熱！！<br>激熱！！<br>最強Densys！！</div>
+ <div class="jackpot-title">激熱！！<br>激熱！！<br>激熱！！</div>
  <div class="jackpot-message" id="jackpotMessage">７７７！！大当たり！！</div>
  <button class="close-button" id="again">もう一度遊ぶ！！</button>
 </div>
@@ -554,7 +554,7 @@ function resetGame(){
  stopBGM();
  stopSevenFireworks();
  overlay.classList.remove("show","small-win");
- document.querySelector(".jackpot-title").innerHTML="激熱！！<br>激熱！！<br>激熱！！";
+ document.querySelector(".jackpot-title").innerHTML="激熱！！<br>激熱！！<br>最強Densys！！";
  document.body.classList.remove("hot");
  reels.forEach((r,col)=>{
   if(r&&r.frame) cancelAnimationFrame(r.frame);
